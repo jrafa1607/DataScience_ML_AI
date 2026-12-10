@@ -8,6 +8,7 @@ List of high-quality public dataset repositories to conduct experiments, train m
 | **[Google Dataset Search](https://datasetsearch.research.google.com/)** | A search engine by Google that helps find datasets stored across thousands of repositories on the web. |
 | **[Hugging Face](https://huggingface.co/datasets)** | Collection of state-of-the-art datasets, focused on NLP, Audio, Computer Vision, and Multimodal tasks. |
 | **[Kaggle](https://www.kaggle.com/datasets)** | Thousands of community-published datasets and data science competitions. |
+| **[OpenML](https://www.openml.org/search?type=data)** | Open Platform for sharing Datasets, Algorithms, and Experiments. |
 | **[Our World in Data](https://ourworldindata.org/)** | Excellent resource for global trend data regarding poverty, health, energy, environment, and demographics. |
 | **[Portal BR](https://dados.gov.br/home)** | Official Brazilian government open data portal. |
 | **[UCI Machine Learning](https://archive.ics.uci.edu/datasets)** | One of the Most Famous repositories in the ML community, ideal for benchmarking algorithms. |
